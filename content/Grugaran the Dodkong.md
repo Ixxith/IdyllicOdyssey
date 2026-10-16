@@ -6,6 +6,6 @@ At some point, the dragons and Giantfolk came into conflict. During a raid, Isab
 
 However the price was that Grugaran was turned into a lich, and what little empathy he had left was completely gone. He began to enslave all non-giants or giantkin, and began a tyrannical reign where he attempted to rebuild
 
-However, rebel forces arose to stop Grugaran, and he was defeated by the human hero Ria. Unknown to most people, she was unable to defeat Grugaran, not knowing where his phylactery was located, and instead imprisoned him in a jade statue, hiding it.
+However, rebel forces arose to stop Grugaran, and he was defeated by the human hero [[Ria]]. Unknown to most people, she was unable to defeat Grugaran, not knowing where his phylactery was located, and instead imprisoned him in a jade statue, hiding it.
 
 A cult known as the [[Grugarians]] are attempting to resurrect this lich and have stolen the jade statue that had the *Imprisonment* spell cast on it.
