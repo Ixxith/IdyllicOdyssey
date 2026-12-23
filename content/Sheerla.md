@@ -29,5 +29,5 @@ Capital city of the [[Kingdom of Nilt]]. High levels of wealth inequality.
 Notable people
 - [[Bibfius Tirog Rayor]]
 - [[Virtue]]
-- [[Mysterious Woman]]
+- [[Torna Mossgazer]]
 - [[Vincent]] 
